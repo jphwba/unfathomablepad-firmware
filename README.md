@@ -1,6 +1,6 @@
 # Unfathomablepad
 
-Unfathomably bad design pcb
+Unfathomablepad is a macropad which has 6 keys and a rotary encoder. On the front plate it has engraved the button names since I will be using it as a media manager to play/pause, adjust volume and such. I named it unfathomablepad because the pcb design is so bad.
 
 ### Macropad Render
 ![macropad1](resources/macropad1.png)
